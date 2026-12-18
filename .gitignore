@@ -1,0 +1,10 @@
+# Only files reviewed for the private classroom belong in the repository.
+/*
+!/.gitattributes
+!/.gitignore
+!/AGENTS.md
+!/README.md
+!/CHANGELOG.md
+!/verify.cjs
+!/2027年初级会计探险课堂_个人学习版.html
+!/2027年初级会计探险课堂_个人学习版使用说明.pdf

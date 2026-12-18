@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.pdf binary
+*.html text eol=lf
+AGENTS.md export-ignore
+README.md export-ignore
+CHANGELOG.md export-ignore
+verify.cjs export-ignore
+.gitignore export-ignore
+.gitattributes export-ignore
